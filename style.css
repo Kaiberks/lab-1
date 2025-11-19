@@ -1,0 +1,118 @@
+body{
+    font-family: 'Inter', sans-serif;
+    background: var(--Color-bg-bg, #F1F1F1);
+    padding: 30px;
+    margin: 0;
+}
+.page-heading {
+    font-family: "Inter", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: var(--Color-text-text);
+    margin-bottom: 20px;
+}
+.container {
+    width: 100%;
+    max-width: 1376px;
+    margin: 0 auto;
+}
+:root {
+    --Color-text-text: #303030;
+    --Color-bg: #F1F1F1;
+    --Color-icon-icon-success: #29845A;
+    --Color-text-link-link: #0070F3;
+    --Height-table-row: 44px;
+    --Color-bg-fill-fill-success-secondary: #CDFEE1;
+    --Color-text-text-success: #0C5132;
+    --Color-border-border: #E3E3E3;
+}
+.tabs-wrapper{
+    background-color: #FFFFFF;
+    border: 1px solid var(--Color-border-border);
+    margin-bottom: 20px;
+    border-radius: 8px;
+    padding: 0 16px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+.tabs{
+    display: flex;
+    gap: 40px;
+}
+.tab{
+    padding: 10px 0;
+    font-weight: 450;
+    font-style: Medium;
+    font-size: 13px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    cursor: pointer;
+    padding-bottom: 8px;
+    border-bottom: 2px solid transparent;
+
+}
+.tab.active{
+      color: var(--Color-text-text);
+    border-bottom: 2px solid var(--Color-icon-icon-success);
+}
+.table-wrapper{
+    background: #FFFFFF;
+    border: 1px solid var(--Color-border-border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+.table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.table th,
+.table td{
+    font-weight: 450;
+    font-style: Medium;
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 13px;
+    border-top: 1px solid var(--Color-border-border);
+    line-height: 20px;
+    letter-spacing: 0px;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+}
+.table td a {
+  color: var(--Color-text-link-link);
+  text-decoration: underline;
+}
+.status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.status.draft {
+  background: #F3F3F3;
+  color: #616161;
+}
+
+.status.active {
+  background: var(--Color-bg-fill-fill-success-secondary);
+  color: var(--Color-text-text-success);
+}
+.btn-delete {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.btn-delete img {
+  width: 16px;
+  height: 16px;
+  opacity: 0.7;
+}
+
+.btn-delete:hover img {
+  opacity: 1;
+}
