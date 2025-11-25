@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formula</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="resources/reset.css">
+    <link rel="stylesheet" href="resources/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="breadcrumbs">
+            <a href="index.html">settings</a> &gt; <a href="setting.html">setting-name</a> &gt; <span>formula-name</span>
+        </nav>
+
+        <header class="page-header">
+            <h1 class="page-heading">Formula Name</h1>
+            <div class="controls">
+                <button class="btn btn-secondary">Discard</button>
+                <button class="btn btn-primary disabled">Save</button>
+            </div>
+        </header>
+
+        <div class="card">
+            <div class="input-field">
+                <label for="formula-title">Title</label>
+                <input type="text" id="formula-title" placeholder="formula-name">
+            </div>
+        </div>
+        </header>
+        
+        <main class="formula-main">
+            <div class="formula-column">
+                <div class="card">
+                    <h2 class="card-heading">Formula settings <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.00002 3.55555C8.46026 3.55556 8.83335 3.92866 8.83334 4.3889L8.83328 8.27779C8.83327 8.73803 8.46017 9.11112 7.99993 9.11111C7.53969 9.1111 7.1666 8.738 7.16661 8.27776L7.16668 4.38887C7.16669 3.92864 7.53979 3.55555 8.00002 3.55555Z" fill="#4A4A4A"/>
+                        <path d="M9.11112 11.3333C9.11112 11.947 8.61366 12.4444 8.00001 12.4444C7.38636 12.4444 6.8889 11.947 6.8889 11.3333C6.8889 10.7197 7.38636 10.2222 8.00001 10.2222C8.61366 10.2222 9.11112 10.7197 9.11112 11.3333Z" fill="#4A4A4A"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M15.7778 8C15.7778 12.2955 12.2956 15.7778 8.00001 15.7778C3.70446 15.7778 0.222229 12.2955 0.222229 8C0.222229 3.70445 3.70446 0.222221 8.00001 0.222221C12.2956 0.222221 15.7778 3.70445 15.7778 8ZM14.1111 8C14.1111 11.3751 11.3751 14.1111 8.00001 14.1111C4.62493 14.1111 1.8889 11.3751 1.8889 8C1.8889 4.62493 4.62493 1.88889 8.00001 1.88889C11.3751 1.88889 14.1111 4.62493 14.1111 8Z" fill="#4A4A4A"/>
+                        </svg>
+                        </h2>
+                    <div class="input-field">
+                        <label>Formula</label>
+                        <input type="text" placeholder="X * Y">
+                        <p class="input-description">X - cryptocurrency price, Y - product price</p>
+                    </div>
+                    <div class="input-field">
+                        <label>Frequency</label>
+                        <input type="text" placeholder="1000">
+                        <p class="input-description">Cryptocurrency price update frequency. In milliseconds (like 1000ms == 1s)</p>
+                    </div>
+                    <div class="input-field">
+                         <div class="search-field">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M10.5808 11.7593C9.55513 12.5379 8.276 13.0001 6.88894 13.0001C3.51387 13.0001 0.777832 10.264 0.777832 6.88894C0.777832 3.51387 3.51387 0.777832 6.88894 0.777832C10.264 0.777832 13.0001 3.51387 13.0001 6.88894C13.0001 8.276 12.5379 9.55513 11.7593 10.5808L14.9782 13.7997C15.3036 14.1251 15.3036 14.6528 14.9782 14.9782C14.6528 15.3036 14.1251 15.3036 13.7997 14.9782L10.5808 11.7593ZM11.3334 6.88894C11.3334 9.34354 9.34354 11.3334 6.88894 11.3334C4.43434 11.3334 2.4445 9.34354 2.4445 6.88894C2.4445 4.43434 4.43434 2.4445
+434 2.4445 6.88894 2.4445C9.34354 2.4445 11.3334 4.43434 11.3334 6.88894Z" fill="#4A4A4A"/>
+                            </svg>
+
+                            <input type="text" placeholder="Search">
+                        </div>
+                        <p class="input-description">Select crypto from the list or search the one you need</p>
+                    </div>
+                    <ul class="crypto-list">
+                        <li><img src="resources/case.jpg" alt="crypto icon"> Bitcoin</li>
+                        <li><img src="resources/case.jpg" alt="crypto icon"> Ethereum</li>
+                        <li><img src="resources/case.jpg" alt="crypto icon"> Ripple</li>
+                        <li><img src="resources/case.jpg" alt="crypto icon"> Litecoin</li>
+                    </ul>
+                    <button class="btn btn-primary full-width">Save</button>
+                </div>
+            </div>
+
+            <div class="formula-column">
+                <div class="card">
+                    <h2 class="card-heading">Add collections</h2>
+                    <div class="search-field">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M10.5808 11.7593C9.55513 12.5379 8.276 13.0001 6.88894 13.0001C3.51387 13.0001 0.777832 10.264 0.777832 6.88894C0.777832 3.51387 3.51387 0.777832 6.88894 0.777832C10.264 0.777832 13.0001 3.51387 13.0001 6.88894C13.0001 8.276 12.5379 9.55513 11.7593 10.5808L14.9782 13.7997C15.3036 14.1251 15.3036 14.6528 14.9782 14.9782C14.6528 15.3036 14.1251 15.3036 13.7997 14.9782L10.5808 11.7593ZM11.3334 6.88894C11.3334 9.34354 9.34354 11.3334 6.88894 11.3334C4.43434 11.3334 2.4445 9.34354 2.4445 6.88894C2.4445 4.43434 4.43434 2.4445 6.88894 2.4445C9.34354 2.4445 11.3334 4.43434 11.3334 6.88894Z" fill="#4A4A4A"/>
+                        </svg>
+
+                        <input type="text" placeholder="Search">
+                    </div>
+                    <p class="selection-info">2 selected</p>
+                    <ul class="selection-list">
+                        <li><input type="checkbox" id="col1" checked> <label for="col1"><img src="resources/case.jpg" alt="product icon"> Collection 1</label></li>
+                        <li><input type="checkbox" id="col2"> <label for="col2"><img src="resources/case.jpg" alt="product icon"> Collection 2</label></li>
+                        <li><input type="checkbox" id="col3" checked> <label for="col3"><img src="resources/case.jpg" alt="product icon"> Collection 3</label></li>
+                    </ul>
+                    <div class="card-controls">
+                        <button class="btn btn-secondary">Cancel</button>
+                        <button class="btn btn-primary">Save</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h2 class="card-heading">Add products</h2>
+                    <div class="search-field">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M10.5808 11.7593C9.55513 12.5379 8.276 13.0001 6.88894 13.0001C3.51387 13.0001 0.777832 10.264 0.777832 6.88894C0.777832 3.51387 3.51387 0.777832 6.88894 0.777832C10.264 0.777832 13.0001 3.51387 13.0001 6.88894C13.0001 8.276 12.5379 9.55513 11.7593 10.5808L14.9782 13.7997C15.3036 14.1251 15.3036 14.6528 14.9782 14.9782C14.6528 15.3036 14.1251 15.3036 13.7997 14.9782L10.5808 11.7593ZM11.3334 6.88894C11.3334 9.34354 9.34354 11.3334 6.88894 11.3334C4.43434 11.3334 2.4445 9.34354 2.4445 6.88894C2.4445 4.43434 4.43434 2.4445 6.88894 2.4445C9.34354 2.4445 11.3334 4.43434 11.3334 6.88894Z" fill="#4A4A4A"/>
+                        </svg>
+
+                        <input type="text" placeholder="Search">
+                    </div>
+
+                    <ul class="selection-list product-list">
+                        <li>
+                            <div> <input ty
+pe="checkbox" id="prod1" checked> 
+                                <label for="prod1"><img src="resources/case.jpg" alt="product icon"> Product 1</label>
+                            </div>
+                            <ul class="variant-list">
+                                <li><input type="checkbox" id="prod1-var1" checked> <label for="prod1-var1"><img src="resources/case.jpg" alt="product icon"> Variant 1</label></li>
+                                <li><input type="checkbox" id="prod1-var2" checked> <label for="prod1-var2"><img src="resources/case.jpg" alt="product icon"> Variant 2</label></li>
+                                <li><input type="checkbox" id="prod1-var3" checked> <label for="prod1-var3"><img src="resources/case.jpg" alt="product icon"> Variant 3</label></li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <div> <input type="checkbox" id="prod2" checked> 
+                                <label for="prod2"><img src="resources/case.jpg" alt="product icon"> Product 2</label>
+                            </div>
+                            <ul class="variant-list">
+                                <li><input type="checkbox" id="prod2-var1" checked> <label for="prod2-var1"><img src="resources/case.jpg" alt="product icon"> Variant 1</label></li>
+                                <li><input type="checkbox" id="prod2-var2" checked> <label for="prod2-var2"><img src="resources/case.jpg" alt="product icon"> Variant 2</label></li>
+                                <li><input type="checkbox" id="prod2-var3" checked> <label for="prod2-var3"><img src="resources/case.jpg" alt="product icon"> Variant 3</label></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <div class="card-controls">
+                        <button class="btn btn-secondary">Cancel</button>
+                        <button class="btn btn-primary">Save</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+    </div>
+</body>
+</html>
