@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setting Name</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="resources/reset.css">
+    <link rel="stylesheet" href="scss/styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="breadcrumbs">
+            <a href="index.html">Home</a> &gt; <span>Setting Name</span>
+        </nav>
+
+        <header class="page-header">
+            <h1 class="page-heading">Setting Name</h1>
+            <div class="controls">
+                <button class="btn btn-secondary">Discard</button>
+                <button class="btn btn-primary disabled">Save</button>
+                <a href="formula.html" class="btn btn-primary">Create Formula</a>
+            </div>
+        </header>
+
+        <div class="card">
+            <div class="input-field">
+                <label for="setting-title">Title</label>
+                <input type="text" id="setting-title" placeholder="Setting Name">
+            </div>
+        </div>
+
+        <div class="card empty-state">
+            <img src="resources/empty-state-icon.svg" alt="No formulas icon">
+            <p>Oopsie, seems that you have no formulas yet</p>
+            <a href="formula.html" class="btn-create-first">
+                <span>+</span>
+                Create your first formula!
+            </a>
+        </div>
+
+        <div class="card">
+            <h2 class="card-heading">Formulas</h2>
+            <ul class="formulas-list">
+                <li>
+                    <span>BTC increase each 2 sec for T-Shirts</span>
+                    <div class="actions">
+                        <button><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M14.2838 1.71578C13.1145 0.546554 11.2189 0.546566 10.0497 1.7158L9.38466 2.38082L9.37494 2.37109L8.19643 3.5496L8.20617 3.55935L1.67275 10.093C1.09974 10.666 0.777832 11.4432 0.777832 12.2535V14.3886C0.777832 14.6097 0.86563 14.8216 1.02191 14.9779C1.17819 15.1342 1.39015 15.222 1.61117 15.222L3.74623 15.222C4.55663 15.222 5.33383 14.9 5.90686 14.327L14.2838 5.9498C15.453 4.78059 15.4529 2.88497 14.2838 1.71578ZM9.38468 4.73786L2.85128 11.2715C2.59082 11.5319 2.4445 11.8852 2.4445 12.2535L2.4445 13.5553H3.74623C4.11459 13.5553 4.46786 13.409 4.72833 13.1485L11.2617 6.6149L9.38468 4.73786ZM12.4402 5.43637L13.1053 4.7713C13.6236 4.25297 13.6236 3.41261 13.1052 2.89428C12.5869 2.37595 11.7465 2.37595 11.2282 2.8943L10.5632 3.55933L12.4402 5.43637Z" fill="#4A4A4A"/>
+                        </svg>
+                        </button>
+                        <button><img src="resources/Icon-remove.svg" alt="Delete"></button>
+                    </div>
+                </li>
+                <li>
+                    <span>BTC increase each 2 sec for T-Shirts</span>
+                    <div class="actions">
+                        <button><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M14.2838 1.71578C13.1145 0.546554 11.2189 0.546566 10.0497 1.7158L9.38466 2.38082L9.37494 2.37109L8.19643 3.5496L8.20617 3.55935L1.67275 10.093C1.09974 10.666 0.777832 11.4432 0.777832 12.2535V14.3886C0.777832 14.6097 0.86563 14.8216 1.02191 14.9779C1.17819 15.1342 1.39015 15.222 1.61117 15.222L3.74623 15.222C4.55663 15.222 5.33383 14.9 5.90686 14.327L14.2838 5.9498C15.453 4.78059 15.4529 2.88497 14.2838 1.71578ZM9.38468 4.73786L2.85128 11.2715C2.59082 11.5319 2.4445 11.8852 2.4445 12.2535L2.4445 13.5553H3.74623C4.11459 13.5553 4.46786 13.409 4.72833 13.1485L11.2617 6.6149L9.38468 4.73786ZM12.4402 5.43637L13.1053 4.7713C13.6236 4.25297 13.6236 3.41261
+13.1052 2.89428C12.5869 2.37595 11.7465 2.37595 11.2282 2.8943L10.5632 3.55933L12.4402 5.43637Z" fill="#4A4A4A"/>
+                        </svg>
+                        </button>
+                        <button><img src="resources/Icon-remove.svg" alt="Delete"></button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
