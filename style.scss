@@ -1,0 +1,407 @@
+@import 'variables';
+@import 'mixin';
+
+body {
+  font-family: $font-family;
+  background: $color-bg;
+  padding: 30px;
+  margin: 0;
+
+  // Адаптивність для body
+  @include mobile {
+    padding: 15px;
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: 1376px;
+  margin: 0 auto;
+}
+
+// Заголовки
+.page-heading {
+  font-family: $font-family;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: $color-text;
+  margin-bottom: 20px;
+
+  @include mobile {
+    font-size: 20px;
+  }
+}
+
+.page-header {
+  @include flex-center-between;
+  margin-bottom: 24px;
+
+  // Адаптація хедера сторінки
+  @include tablet {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
+// Кнопки
+.btn {
+  padding: 8px 16px;
+  border-radius: $btn-radius;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: opacity 0.2s;
+
+  &-primary {
+    background-color: $color-primary;
+    color: $color-white;
+    border-color: $color-primary;
+
+    &.disabled {
+      background-color: $color-border;
+      color: darken($color-border, 30%); // Використання SCSS функції кольору
+      border-color: $color-border;
+      cursor: not-allowed;
+    }
+  }
+
+  &-secondary {
+    background-color: $color-white;
+    color: $color-text;
+    border-color: $color-border;
+  }
+
+  &-delete {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+
+    img {
+      width: 16px;
+      height: 16px;
+      opacity: 0.7;
+    }
+
+    &:hover img {
+      opacity: 1;
+    }
+  }
+  
+  // Кнопка на повну ширину для мобільних
+  &.full-width {
+    width: 100%;
+    padding: 12px;
+  }
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+
+  @include mobile {
+    width: 100%;
+    flex-direction: column;
+    
+    .btn {
+      width: 100%;
+      text-align: center;
+    }
+  }
+}
+
+// Таби
+.tabs-wrapper {
+  @include card-style;
+  padding: 0 16px;
+  margin-bottom: 24px;
+  
+  // Скрол для табів на малих екранах
+  @include mobile {
+    overflow-x: auto;
+  }
+}
+
+.tabs {
+  display: flex;
+  gap: 40px;
+
+  .tab {
+    padding: 10px 0 8px;
+    font-weight: 450;
+    font-size: 13px;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+
+    &.active {
+      color: $color-text;
+      border-bottom: 2px solid $color-success;
+    }
+  }
+}
+
+// Таблиця
+.table-wrapper {
+  @include card-style;
+  overflow: hidden;
+  // Додаємо горизонтальний скрол для таблиці на мобільних
+  overflow-x: auto; 
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px; // Щоб таблиця не ламалась, а скролилась
+
+  th, td {
+    font-weight: 450;
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 13px;
+    border-top: 1px solid $color-border;
+  }
+
+  td a {
+    color: $color-link;
+    text-decoration: underline;
+  }
+}
+
+// Статуси
+.status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+
+  &.draft {
+    background: #F3F3F3;
+    color: $color-text-secondary;
+  }
+
+  &.active {
+    background: $color-success-bg;
+    color: $color-success-text;
+  }
+}
+
+// Картки (Cards)
+.card {
+  @include card-style;
+  padding: 24px;
+  margin-bottom: 24px;
+
+  &-heading {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    @include flex-center;
+    gap: 8px;
+
+    img, svg {
+        width: 16px;
+        height: 16px;
+    }
+  }
+
+  &-controls {
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+      margin-top: 16px;
+  }
+}
+
+// Форми
+.input-field {
+  margin-bottom: 16px;
+
+  label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+
+  input[type="text"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid $color-input-border;
+    border-radius: $btn-radius;
+    font-size: 14px;
+    
+    // Використання lighten для фокусу
+    &:focus {
+        border-color: darken($color-input-border, 20%);
+    }
+  }
+}
+
+.input-description {
+  font-size: 12px;
+  color: $color-text-secondary;
+  margin-top: 6px;
+}
+
+// Empty State
+.empty-state {
+  text-align: center;
+  padding: 60px 24px;
+  display:
+  flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+
+  img {
+    width: 80px;
+    height: 80px;
+  }
+
+  p {
+    font-weight: 500;
+    color: $color-text-secondary;
+  }
+}
+
+.btn-create-first {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: $color-link;
+  font-weight: 600;
+
+  span {
+    border: 1px solid $color-input-border;
+    width: 24px;
+    height: 24px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+  }
+}
+
+// Список формул
+.formulas-list li {
+  @include flex-center-between;
+  padding: 12px 0;
+  border-bottom: 1px solid $color-border;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  .actions {
+    display: flex;
+    gap: 8px;
+
+    button {
+      opacity: 0.7;
+      &:hover { opacity: 1; }
+      
+      img, svg {
+          width: 16px;
+          height: 16px;
+      }
+    }
+  }
+}
+
+// Layout for Formula Page
+.formula-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+
+  @include tablet {
+    grid-template-columns: 1fr; // Одна колонка на планшетах
+  }
+}
+
+.formula-column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+// Пошук та списки
+.search-field {
+  position: relative;
+
+  svg, img {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.5;
+    width: 18px;
+    height: 18px;
+  }
+
+  input {
+    padding-left: 36px;
+  }
+}
+
+.crypto-list, .selection-list {
+  margin: 16px 0;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    font-size: 14px;
+  }
+
+  img {
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    vertical-align: middle;
+  }
+}
+
+// Списки продуктів (Product List Specifics)
+.product-list {
+  > li {
+    display: block;
+    margin-bottom: 16px;
+
+    > div {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      label { font-weight: 600; }
+    }
+  }
+
+  label { font-weight: 500; }
+
+  .variant-list {
+    padding-left: 42px;
+    margin-top: 8px;
+  }
+}
+
+// Breadcrumbs
+.breadcrumbs {
+  margin-bottom: 16px;
+  color: $color-text-secondary;
+
+  a {
+    color: $color-link;
+  }
+}
+
+.selection-info {
+  font-size: 13px;
+  color: $color-text-secondary;
+  margin-top: 12px;
+}
